@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I'm Griyo, an Informatics student from Indonesia.
+I'm Griyo, an Information System student from Indonesia.
 
 ## 🚀 Currently Learning
 - Laravel
